@@ -1,8 +1,35 @@
-# Infrangible Catalog Filter Sorter Hyvä Theme
+# Infrangible Catalog Filter Sorter Hyvä
 
-## Introduction
+Makes the **Sort By** group of `infrangible/m2-catalog-filter-sorter` in the layered navigation work in stores with a
+Hyvä theme: the sort options have no product counts, and the sorter of the toolbar is hidden if configured.
 
-This module adds compatibility between Infrangible Catalog Filter Sorter and Hyvä theme.
+## How it works
+
+- The styles are plain CSS for Tailwind CSS 3 (Hyvä 1.3) and 4 (Hyvä 1.4 and newer).
+
+## Configuration
+
+The module has no settings of its own, it uses the ones of `infrangible/m2-catalog-filter-sorter`.
+
+## Requirements
+
+- Magento Open Source or Adobe Commerce 2.4.6 or newer
+- PHP 8.1 or newer
+- Hyvä Theme 1.3.11 or newer
+- `infrangible/m2-catalog-filter-sorter` 2.0
+
+## Installation
+
+```bash
+composer require infrangible/m2-catalog-filter-sorter-hyva
+bin/magento module:enable Infrangible_CatalogFilterSorterHyva
+bin/magento setup:upgrade
+```
+
+In production mode, also run `bin/magento setup:di:compile` and `bin/magento setup:static-content:deploy`.
+
+Generate the styles of the Hyvä theme again afterwards (`bin/magento hyva:config:generate`, then `npm run build` in the
+folder `web/tailwind` of the theme).
 
 ## License
 
